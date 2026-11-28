@@ -147,13 +147,13 @@
    "date": "2026-11-28T16:00",
    "home": "ASCA 1",
    "away": "JSC 1",
-   "played": false,
-   "sh": null,
-   "sa": null,
+   "played": true,
+   "sh": 0,
+   "sa": 3,
    "forfeit": null,
-   "sets": "",
-   "points": "",
-   "venue": "GYMNASE DE L'ANTONIÈRE"
+   "sets": "14:25, 14:25, 18:25",
+   "points": "046-075",
+   "venue": ""
   },
   {
    "code": "18MA012",
@@ -636,14 +636,14 @@
   {
    "rank": 1,
    "team": "JSC 1",
-   "pts": 6,
-   "j": 2,
-   "g": 2,
+   "pts": 9,
+   "j": 3,
+   "g": 3,
    "p": 0,
-   "setP": 6,
+   "setP": 9,
    "setC": 0,
-   "ptP": 150,
-   "ptC": 98
+   "ptP": 225,
+   "ptC": 144
   },
   {
    "rank": 2,
@@ -685,14 +685,14 @@
    "rank": 5,
    "team": "ASCA 1",
    "pts": 0,
-   "j": 2,
+   "j": 3,
    "g": 0,
-   "p": 2,
+   "p": 3,
    "setP": 1,
-   "setC": 6,
-   "ptP": 137,
-   "ptC": 170
+   "setC": 9,
+   "ptP": 183,
+   "ptC": 245
   }
  ],
- "updated": "2026-11-23T19:15:18+00:00"
+ "updated": "2026-11-28T22:29:58+00:00"
 }
