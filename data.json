@@ -158,7 +158,7 @@
   {
    "code": "18MA012",
    "journee": 4,
-   "date": "2026-11-28T14:00",
+   "date": "2026-12-19T13:00",
    "home": "ETINCELLE MAYENNE",
    "away": "CSSG LE MANS 3",
    "played": false,
@@ -167,7 +167,7 @@
    "forfeit": null,
    "sets": "",
    "points": "",
-   "venue": "SALLE ROBERT BURON"
+   "venue": "ROBERT BURON"
   },
   {
    "code": "18MA013",
@@ -694,5 +694,5 @@
    "ptC": 245
   }
  ],
- "updated": "2026-11-28T22:29:58+00:00"
+ "updated": "2026-12-01T09:25:49+00:00"
 }
