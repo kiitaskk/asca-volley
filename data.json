@@ -242,16 +242,16 @@
   {
    "code": "18MR018",
    "journee": 6,
-   "date": "2026-12-12T14:00",
-   "home": "ASCA 1",
-   "away": "CSSG LE MANS 3",
+   "date": "2026-12-12T18:30",
+   "home": "CSSG LE MANS 3",
+   "away": "ASCA 1",
    "played": false,
    "sh": null,
    "sa": null,
    "forfeit": null,
    "sets": "",
    "points": "",
-   "venue": "COMPLEXE SPORTIF RAOUL ROUSSEL"
+   "venue": "GYMNASE COUBERTIN"
   },
   {
    "code": "18MR019",
@@ -694,5 +694,5 @@
    "ptC": 245
   }
  ],
- "updated": "2026-12-05T16:23:01+00:00"
+ "updated": "2026-12-05T23:15:29+00:00"
 }
