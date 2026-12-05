@@ -203,13 +203,13 @@
    "date": "2026-12-05T13:00",
    "home": "JSC 1",
    "away": "CSSG LE MANS 2",
-   "played": false,
-   "sh": null,
-   "sa": null,
+   "played": true,
+   "sh": 3,
+   "sa": 0,
    "forfeit": null,
-   "sets": "",
-   "points": "",
-   "venue": "GYMNASE CAMUS"
+   "sets": "25:13, 25:23, 25:14",
+   "points": "075-050",
+   "venue": ""
   },
   {
    "code": "18MR016",
@@ -636,26 +636,26 @@
   {
    "rank": 1,
    "team": "JSC 1",
-   "pts": 9,
-   "j": 3,
-   "g": 3,
+   "pts": 12,
+   "j": 4,
+   "g": 4,
    "p": 0,
-   "setP": 9,
+   "setP": 12,
    "setC": 0,
-   "ptP": 225,
-   "ptC": 144
+   "ptP": 300,
+   "ptC": 194
   },
   {
    "rank": 2,
    "team": "CSSG LE MANS 2",
    "pts": 5,
-   "j": 2,
+   "j": 3,
    "g": 2,
-   "p": 0,
+   "p": 1,
    "setP": 6,
-   "setC": 3,
-   "ptP": 213,
-   "ptC": 181
+   "setC": 6,
+   "ptP": 263,
+   "ptC": 256
   },
   {
    "rank": 3,
@@ -694,5 +694,5 @@
    "ptC": 245
   }
  ],
- "updated": "2026-12-01T09:25:49+00:00"
+ "updated": "2026-12-05T16:23:01+00:00"
 }
