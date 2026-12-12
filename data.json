@@ -245,13 +245,13 @@
    "date": "2026-12-12T18:30",
    "home": "CSSG LE MANS 3",
    "away": "ASCA 1",
-   "played": false,
-   "sh": null,
-   "sa": null,
+   "played": true,
+   "sh": 0,
+   "sa": 3,
    "forfeit": null,
-   "sets": "",
-   "points": "",
-   "venue": "GYMNASE COUBERTIN"
+   "sets": "15:25, 19:25, 21:25",
+   "points": "055-075",
+   "venue": ""
   },
   {
    "code": "18MR019",
@@ -661,16 +661,28 @@
    "rank": 3,
    "team": "CSSG LE MANS 3",
    "pts": 4,
-   "j": 3,
+   "j": 4,
    "g": 1,
-   "p": 2,
+   "p": 3,
    "setP": 5,
-   "setC": 6,
-   "ptP": 225,
-   "ptC": 252
+   "setC": 9,
+   "ptP": 280,
+   "ptC": 327
   },
   {
    "rank": 4,
+   "team": "ASCA 1",
+   "pts": 3,
+   "j": 4,
+   "g": 1,
+   "p": 3,
+   "setP": 4,
+   "setC": 9,
+   "ptP": 258,
+   "ptC": 300
+  },
+  {
+   "rank": 5,
    "team": "ETINCELLE MAYENNE",
    "pts": 3,
    "j": 4,
@@ -680,19 +692,7 @@
    "setC": 10,
    "ptP": 280,
    "ptC": 323
-  },
-  {
-   "rank": 5,
-   "team": "ASCA 1",
-   "pts": 0,
-   "j": 3,
-   "g": 0,
-   "p": 3,
-   "setP": 1,
-   "setC": 9,
-   "ptP": 183,
-   "ptC": 245
   }
  ],
- "updated": "2026-12-12T16:52:47+00:00"
+ "updated": "2026-12-12T23:07:05+00:00"
 }
