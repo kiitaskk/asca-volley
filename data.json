@@ -284,7 +284,7 @@
   {
    "code": "18MR021",
    "journee": 7,
-   "date": "2027-01-09T13:00",
+   "date": "2027-03-27T13:00",
    "home": "JSC 1",
    "away": "ETINCELLE MAYENNE",
    "played": false,
@@ -694,5 +694,5 @@
    "ptC": 323
   }
  ],
- "updated": "2026-12-12T23:07:05+00:00"
+ "updated": "2026-12-18T13:53:55+00:00"
 }
