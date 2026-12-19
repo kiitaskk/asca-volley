@@ -161,13 +161,13 @@
    "date": "2026-12-19T13:00",
    "home": "ETINCELLE MAYENNE",
    "away": "CSSG LE MANS 3",
-   "played": false,
-   "sh": null,
-   "sa": null,
+   "played": true,
+   "sh": 3,
+   "sa": 0,
    "forfeit": null,
-   "sets": "",
-   "points": "",
-   "venue": "ROBERT BURON"
+   "sets": "25:18, 25:13, 25:22",
+   "points": "075-053",
+   "venue": ""
   },
   {
    "code": "18MA013",
@@ -659,18 +659,30 @@
   },
   {
    "rank": 3,
-   "team": "CSSG LE MANS 3",
-   "pts": 4,
-   "j": 4,
-   "g": 1,
+   "team": "ETINCELLE MAYENNE",
+   "pts": 6,
+   "j": 5,
+   "g": 2,
    "p": 3,
-   "setP": 5,
-   "setC": 9,
-   "ptP": 280,
-   "ptC": 327
+   "setP": 7,
+   "setC": 10,
+   "ptP": 355,
+   "ptC": 376
   },
   {
    "rank": 4,
+   "team": "CSSG LE MANS 3",
+   "pts": 4,
+   "j": 5,
+   "g": 1,
+   "p": 4,
+   "setP": 5,
+   "setC": 12,
+   "ptP": 333,
+   "ptC": 402
+  },
+  {
+   "rank": 5,
    "team": "ASCA 1",
    "pts": 3,
    "j": 4,
@@ -680,19 +692,7 @@
    "setC": 9,
    "ptP": 258,
    "ptC": 300
-  },
-  {
-   "rank": 5,
-   "team": "ETINCELLE MAYENNE",
-   "pts": 3,
-   "j": 4,
-   "g": 1,
-   "p": 3,
-   "setP": 4,
-   "setC": 10,
-   "ptP": 280,
-   "ptC": 323
   }
  ],
- "updated": "2026-12-18T13:53:55+00:00"
+ "updated": "2026-12-19T17:40:45+00:00"
 }
